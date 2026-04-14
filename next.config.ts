@@ -12,6 +12,10 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Required for Prisma on Vercel
+  outputFileTracingIncludes: {
+    "/*": ["./node_modules/@prisma/client/**", "./node_modules/.prisma/**"],
+  },
 };
 
 export default nextConfig;
